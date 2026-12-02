@@ -1,0 +1,12 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[44057],{
+
+/***/ 972068:
+function(_, __, __webpack_require__) {__webpack_require__.n_x = __webpack_require__.n;const __web_req__ = __webpack_require__;__web_req__(905716);__web_req__(597172);__web_req__(734120);__web_req__(73030);__web_req__(143712);globalThis._5f74ec40302898c5a55451c9fbd04240 = globalThis._5f74ec40302898c5a55451c9fbd04240 || {};(function(__c) {var y6=__c.y6;var P7c=function(){return{ref:void 0,set:a=>{__c.w(a==null)}}},Q7c=__webpack_require__(296713),R7c=Q7c.Fragment,z6=Q7c.jsx,S7c=Q7c.jsxs;var T7c=__webpack_require__(270531).PA;var U7c;U7c=(a,b={})=>__c.f_(a,{color:"#ffffff",...b});
+__c.LGc={zm:__c.Nz()(({IB:{expr:a}})=>({...__c.TV,metadata:{type:"demo-12",name:__c.Gb("vAIjvQ",[12])},QW:["responsive"],NB:__c.L7c,C:__c.Mz(T7c(({data:{C:b,local:c},Ga:{page:d,Ub:e},wf:f})=>{const g=a.classes.ZU,h=a.classes.qla,k=[`Document ID: ${d.container.id}`,`Language: ${d.container.language??"not set"}`,`Interactivity: ${e>10?"PERSISTENT":"NONE"}`,`Selected: ${c.selected}`,""].join("\n");d=()=>b.width/2+5;const l=a.computed(()=>b.Ja.length),m=y6(b,{Ja:void 0}),n=y6(b,{V:void 0}).map(r=>[r],
+([r])=>r),p=[],q=h.create({},{S:{fill:g.create({},{S:{Qa:P7c()}})},attributes:{weight:y6(b,{Gd:void 0}),color:__c.x6(y6(b,{borderColor:void 0})),Pc:y6(b,{Iaa:void 0}).map(r=>r??p,r=>r.length?r:void 0),ff:!0}});return S7c(R7c,{children:[Array(l()).fill(null).map((r,t)=>z6(f.Pw,{args:{},S:{stroke:a.box(q),fill:g.create({},{S:{Qa:P7c()},attributes:{color:__c.x6(m.project(__c.G7c(t)))}})},attributes:{locked:!1,top:0,left:()=>Math.max(t*b.width/l()-.5,0),width:()=>b.width/l()+.5,height:()=>b.height,V:n}},
+t)),z6(f.Lt,{args:{},S:{text:()=>U7c(k,{color:b.wd,...__c.g_(b.Fn)})},attributes:{top:5,left:5,width:40,height:40}}),z6(f.Lt,{args:{},S:{text:()=>b.label},attributes:{top:()=>b.height-40-5,left:d,width:40,height:40}}),z6(f.Lt,{args:{},S:{text:()=>c.i9a},attributes:{top:5,left:d,width:40,height:40},P8:!1}),z6(f.Do,{dD:"footest",style:{position:"absolute",top:b.height-40-5,left:5,width:40,height:40,color:b.wd},children:z6(f.Rj,{text:U7c("This text is rendered as a normal React component.",{color:b.wd,
+...__c.g_(b.Fn)})})})]})}))}))};
+}).call(globalThis, globalThis._5f74ec40302898c5a55451c9fbd04240);}
+
+}])
+//# sourceMappingURL=sourcemaps/5bbb22e7262c70f3.js.map
